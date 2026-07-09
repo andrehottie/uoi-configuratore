@@ -186,9 +186,8 @@ export default function App() {
       <style>{CSS}</style>
 
       <header style={S.header}>
-        <div style={S.eyebrow}>UO Italia Reborn · Calvario dei Caduti</div>
-        <h1 style={S.h1}>Forgia della Cavalcatura</h1>
-        <p style={S.sub}>Incastona le pietre, osserva la build, poi bonda la bestia.</p>
+        <div style={S.eyebrow}>UOI</div>
+        <h1 style={S.h1}>Forgia</h1>
       </header>
 
 
